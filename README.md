@@ -2,14 +2,14 @@
 
 ![AIGC LogC3 项目封面](cover.png)
 
-大开眼界 AI · 王夹克 · v0.1 实验版
+大开眼界 AI · 王夹克 · v0.1.1 实验版
 
 用于准备 AIGC 灰片参考素材、探索暗部控制与风格调色。
 
 ## 下载与操作
 
 - [离线 HTML 工具](index.html)：打开文件后选择 Raw/Download 下载到本地，再用浏览器打开；不依赖达芬奇。
-- [Agent Skill](prepare-logc3-assets.zip)：解压后按宿主支持的 Skill 安装方式使用。
+- [Skill 下载：dkyj AIGClogC3](dkyj-aigclogc3.zip)：解压后按宿主支持的 Skill 安装方式使用。
 - [完整生成约束](log-mapping.md)：追加到原摄影提示词末尾。
 - [操作流程图](workflow-summary.png)
 - [实验记录与缺陷](research-notes.zip)：含对照图与技术说明。
